@@ -1,5 +1,5 @@
-commit=4c67f1ece4f4edaef81e58e964eb78abb1e9809d
-timestamp=2026-11-26T10:10:45Z
+commit=a848b4694c81409992bff6950a188a8c97ec6e1b
+timestamp=2026-12-01T18:16:59Z
 upstream_url=https://github.com/basketikun/infinite-canvas
 upstream_branch=main
-source_ref=v1.0.0-1-g4c67f1e
+source_ref=v1.0.0-2-ga848b46
